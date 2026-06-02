@@ -1,0 +1,28 @@
+{
+  "name": "codex-pressure-test-skill",
+  "version": "0.1.0",
+  "description": "A Codex skill to brutally pressure-test ideas.",
+  "license": "MIT",
+  "author": "Scott Campbell",
+  "bin": {
+    "codex-pressure-test-skill": "scripts/install.js"
+  },
+  "files": [
+    "startup-pressure-test",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "skill",
+    "startup",
+    "yc",
+    "mvp",
+    "validation",
+    "founder"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
